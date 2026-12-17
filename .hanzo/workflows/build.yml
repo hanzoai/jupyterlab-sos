@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
 
     steps:
     - name: Checkout
@@ -62,7 +62,7 @@ jobs:
 
   test_isolated:
     needs: build
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
 
     steps:
     - name: Install Python
@@ -89,7 +89,7 @@ jobs:
 
   check_links:
     name: Check Links
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
